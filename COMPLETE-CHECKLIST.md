@@ -54,10 +54,12 @@ Status is evidence-based. A checkbox is checked only after the item was implemen
 - [ ] XML sitemap, robots, canonical links, social previews and structured data checked on live staging.
 
 ## GitHub and release
-- [ ] Automated tests pass in local environment and GitHub Actions.
-- [ ] GitHub Pages workflow succeeds and public staging URL is verified.
-- [ ] Base44 dependency scan passes against generated files.
-- [ ] HTTPS and direct route loading verified on public staging.
+- [x] Automated tests pass in the local environment and GitHub Actions (4 tests).
+- [x] GitHub Pages workflow succeeds and the public staging URL is verified.
+- [x] Base44 dependency scan passes against generated files.
+- [x] HTTPS verified on public staging.
+- [x] Direct loading and content verified for home, one system page, the lost-revenue calculator and the receptionist demonstration.
+- [ ] Direct loading and content verified for every generated route.
 - [ ] Rollback and DNS transition runbook prepared.
 - [ ] Custom domain configured only after staging acceptance; preserve mail DNS records.
 - [ ] Production deployment verified without disconnecting the old site prematurely.
@@ -728,4 +730,4 @@ Each route below has implementation tracked separately from acceptance. The site
 - [ ] SEO review: sitemap links, robots, canonical URL, structured data and sharing preview on staging.
 - [ ] Security review: no public secrets, unsafe injection paths, real customer data or unauthorized provider actions.
 - [ ] FlowPilot connection: schema, auth, tenant RLS, export/deletion and audit behavior verified with test accounts.
-- [ ] Deployment: GitHub Actions success, every route returns, assets independent, HTTPS and rollback steps confirmed.
+- [ ] Deployment: confirm every generated route returns, check all assets, and document rollback steps. GitHub Actions, HTTPS and selected direct routes are verified.
