@@ -155,7 +155,7 @@ export const calcTools = [
  ['customer-lifetime-value-calculator','Customer Lifetime Value Calculator','Estimate gross customer value from average spend, frequency and retention.','clv'],
  ['automation-savings-calculator','Automation Savings Calculator','Estimate time value for repeated work that could be automated.','savings'],
  ['website-conversion-calculator','Website Conversion Calculator','Estimate inquiries from visits and an assumed conversion rate.','conversion']
-].map(([slug,title,description,kind])=>({path:`tools/${slug}.html`,title,description,slug,kind}));
+].map(([slug,title,description,calcKind])=>({path:`tools/${slug}.html`,title,description,slug,calcKind,kind:'calculator'}));
 
 export const demos = [
  ['crm','Interactive CRM Demonstration','Fictional sample pipeline, contacts and follow-up tasks.'],
