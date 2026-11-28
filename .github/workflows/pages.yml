@@ -15,6 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       SITE_BASE_PATH: /AtlasPoint-Digital/
+      SITE_BUILD_ID: ${{ github.sha }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
