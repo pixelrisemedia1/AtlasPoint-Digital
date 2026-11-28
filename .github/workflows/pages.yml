@@ -16,6 +16,7 @@ jobs:
     env:
       SITE_BASE_PATH: /AtlasPoint-Digital/
       SITE_BUILD_ID: ${{ github.sha }}
+      SITE_CANONICAL_ORIGIN: https://pixelrisemedia1.github.io/AtlasPoint-Digital
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
