@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {paths,systems,services,industries,portfolio,pricing,brand} from '../src/data.js';
+test('required route inventory is unique and complete',()=>{const all=paths.map(x=>x.path);assert.equal(new Set(all).size,all.length);assert.equal(systems.length,7);assert.equal(industries.length,20);assert.ok(paths.some(x=>x.path==='client-portal.html'));assert.ok(paths.some(x=>x.path==='privacy-policy.html'));assert.ok(paths.some(x=>x.path==='tools/lost-revenue-calculator.html'));assert.ok(paths.some(x=>x.path==='demos/ai-receptionist.html'))});
+test('existing portfolio and approved pricing entries remain represented',()=>{assert.equal(portfolio.length,8);assert.equal(pricing.length,11);assert.ok(services.length>=20);assert.ok(brand.email&&brand.phone)});
+test('all pages carry title, description and a safe static path',()=>{for(const page of paths){assert.ok(page.title&&page.description);assert.ok(!page.path.startsWith('/'));assert.ok(!page.path.includes('..'))}});
